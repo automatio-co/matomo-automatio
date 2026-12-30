@@ -34,6 +34,6 @@ Change it or send it as it is. A task takes from ten seconds to several minutes.
 - A person can read only the tasks they started.
 - The key is not sent back to the browser. Anonymous visitors never get the page.
 - An AI writes the answers. Check the sources before you use them.
-- Tested in a browser with Matomo 6.0 on PHP 8.4 and Matomo 5 on PHP 8.1.
+- Tested in a browser with Matomo 6.0 on PHP 8.4 and Matomo 5.14 on PHP 8.3.
 
 MIT licence. Questions: support@automatio.ai or the [issues](https://github.com/automatio-co/matomo-automatio/issues) of the repository.

@@ -45,8 +45,9 @@ try {
   const confirm = page.locator('.modal.open input[type="password"]');
   await confirm.waitFor({ timeout: 15_000 });
   await confirm.pressSequentially("Test-password-1");
+  const saved = page.waitForResponse((response) => response.request().method() === "POST" && response.url().includes("setSystemSettings"));
   await page.locator(".modal.open").getByText("Confirm", { exact: true }).click();
-  await page.waitForTimeout(2500);
+  assert.match(await (await saved).text(), /success/);
   await page.reload();
   await card.locator('input[type="password"]').waitFor();
   assert.ok(!(await page.content()).includes("test-key"));
