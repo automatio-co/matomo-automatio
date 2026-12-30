@@ -1,0 +1,22 @@
+{
+  "AutomatioResearch": {
+    "PluginDescription": "Fragen Sie einen KI-Agenten zu den Seiten und Websites in Ihren Berichten. Er sucht im Web, liest Seiten und antwortet mit Quellen.",
+    "Research": "Recherche",
+    "Intro": "Der Automatio-Agent sucht im Web, öffnet öffentliche Seiten und antwortet mit den Quellen.",
+    "Sent": "Nur der Text, den Sie im Formular absenden, geht an automatio.ai, sonst nichts aus Ihren Berichten.",
+    "ApiKey": "Automatio-API-Schlüssel",
+    "ApiKeyHelp": "Erstellen Sie ihn auf automatio.ai unter Integrations, schalten Sie dafür Agentenläufe ein und setzen Sie ein Kreditlimit. Jede Nutzung verbraucht Credits dieses Kontos.",
+    "Who": "Wer die Recherche nutzen darf",
+    "WhoHelp": "Alle in dieser Auswahl verbrauchen Credits desselben Automatio-Kontos.",
+    "WhoSuperUsers": "Hauptadministratoren",
+    "WhoAdmins": "Alle mit Administratorzugriff auf eine Website",
+    "WhoEveryone": "Alle mit einem Konto",
+    "NoKey": "Es ist kein Automatio-API-Schlüssel eingetragen. Ein Hauptadministrator kann ihn in den allgemeinen Einstellungen eintragen.",
+    "NoAccess": "Sie dürfen die Recherche nicht nutzen.",
+    "Expired": "Diese Seite ist zu alt. Laden Sie sie neu und versuchen Sie es noch einmal.",
+    "Pages": "Seiten mit den meisten Aufrufen der letzten sieben Tage",
+    "Websites": "Websites mit den meisten vermittelten Besuchen der letzten sieben Tage",
+    "AskPage": "Lies die Seite %s. Welche Fragen eines Lesers beantwortet sie, welche lässt sie offen, und ist etwas darauf veraltet?",
+    "AskWebsite": "Worum geht es auf der Website %s, wer betreibt sie und wer liest sie? Lohnt es sich, sie anzusprechen, und wozu?"
+  }
+}

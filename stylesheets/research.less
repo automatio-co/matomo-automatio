@@ -1,0 +1,30 @@
+.automatio-research__picks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin-bottom: 18px;
+
+  strong {
+    flex-basis: 100%;
+    font-weight: 600;
+  }
+
+  button {
+    max-width: 100%;
+    padding: 4px 10px;
+    overflow: hidden;
+    border: 1px solid @theme-color-border;
+    border-radius: 14px;
+    background: @theme-color-background-base;
+    color: @theme-color-text;
+    cursor: pointer;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  button:hover,
+  button:focus {
+    border-color: @theme-color-brand;
+  }
+}

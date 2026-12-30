@@ -1,0 +1,25 @@
+{
+  "name": "AutomatioResearch",
+  "version": "1.0.0",
+  "description": "Ask an AI agent about the pages and websites in your reports. It searches the web, reads pages and answers with sources.",
+  "theme": false,
+  "keywords": ["ai", "agent", "research", "seo", "referrers", "pages"],
+  "license": "MIT",
+  "homepage": "https://github.com/automatio-co/matomo-automatio",
+  "require": {
+    "matomo": ">=5.1.0,<7.0.0-b1",
+    "php": ">=7.4.0"
+  },
+  "authors": [
+    {
+      "name": "Automatio",
+      "email": "support@automatio.ai",
+      "homepage": "https://automatio.ai"
+    }
+  ],
+  "support": {
+    "email": "support@automatio.ai",
+    "issues": "https://github.com/automatio-co/matomo-automatio/issues",
+    "source": "https://github.com/automatio-co/matomo-automatio"
+  }
+}

@@ -1,0 +1,37 @@
+{% extends 'admin.twig' %}
+
+{% set title %}{{ 'AutomatioResearch_Research'|translate }}{% endset %}
+
+{% block content %}
+<h2>{{ title }}</h2>
+<p>{{ 'AutomatioResearch_Intro'|translate }} {{ 'AutomatioResearch_Sent'|translate }}</p>
+
+{% if not hasKey %}
+    <div class="alert alert-info">
+        {{ 'AutomatioResearch_NoKey'|translate }}
+        {% if isSuperUser %}<a href="{{ linkTo({'module': 'CoreAdminHome', 'action': 'generalSettings'}) }}#AutomatioResearch">{{ 'General_Settings'|translate }}</a>{% endif %}
+    </div>
+{% endif %}
+
+<div class="card automatio-research">
+    <div class="card-content">
+        {% if pages or websites %}
+            <div class="automatio-research__picks">
+                {% if pages %}
+                    <strong>{{ 'AutomatioResearch_Pages'|translate }}</strong>
+                    {% for page in pages %}
+                        <button type="button" data-question="{{ 'AutomatioResearch_AskPage'|translate(page)|e('html_attr') }}">{{ page|truncate(60) }}</button>
+                    {% endfor %}
+                {% endif %}
+                {% if websites %}
+                    <strong>{{ 'AutomatioResearch_Websites'|translate }}</strong>
+                    {% for website in websites %}
+                        <button type="button" data-question="{{ 'AutomatioResearch_AskWebsite'|translate(website)|e('html_attr') }}">{{ website|truncate(60) }}</button>
+                    {% endfor %}
+                {% endif %}
+            </div>
+        {% endif %}
+        <div data-automatio-desk data-url="{{ linkTo({'module': 'AutomatioResearch', 'action': 'desk'}) }}" data-fields="{{ fields|e('html_attr') }}"></div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,22 @@
+{
+  "AutomatioResearch": {
+    "PluginDescription": "Ask an AI agent about the pages and websites in your reports. It searches the web, reads pages and answers with sources.",
+    "Research": "Research",
+    "Intro": "The Automatio agent searches the web, opens public pages and answers with the sources.",
+    "Sent": "Only the text you send from the form below goes to automatio.ai, nothing else from your reports.",
+    "ApiKey": "Automatio API key",
+    "ApiKeyHelp": "Make one at automatio.ai under Integrations, switch on agent runs for it and give it a credit limit. Each use spends credits of that account.",
+    "Who": "Who may use the research page",
+    "WhoHelp": "Everybody on this list spends credits of the same Automatio account.",
+    "WhoSuperUsers": "Super users",
+    "WhoAdmins": "Everybody with admin access to a website",
+    "WhoEveryone": "Everybody with an account",
+    "NoKey": "No Automatio API key is set. A super user can add it in the general settings.",
+    "NoAccess": "You may not use the research page.",
+    "Expired": "This page is too old. Reload it and try again.",
+    "Pages": "Pages with the most views in the last seven days",
+    "Websites": "Websites that sent the most visits in the last seven days",
+    "AskPage": "Read the page %s. Which questions of a reader does it answer, which does it leave open, and is anything on it out of date?",
+    "AskWebsite": "What is the website %s about, who runs it and who reads it? Would it be worth contacting them, and about what?"
+  }
+}
